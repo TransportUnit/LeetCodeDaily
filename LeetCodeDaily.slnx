@@ -125,6 +125,7 @@
     <Project Path="Problems/3286. Find a Safe Walk Through a Grid/3286. Find a Safe Walk Through a Grid.csproj" Id="99160d13-810d-4ac9-a461-a45abe56697a" />
     <Project Path="Problems/3314. Construct the Minimum Bitwise Array I/3314. Construct the Minimum Bitwise Array I.csproj" />
     <Project Path="Problems/3355. Zero Array Transformation I/3355. Zero Array Transformation I.csproj" />
+    <Project Path="Problems/3360. Stone Removal Game/3360. Stone Removal Game.csproj" />
     <Project Path="Problems/3370. Smallest Number With All Set Bits/3370. Smallest Number With All Set Bits.csproj" />
     <Project Path="Problems/3375. Minimum Operations to Make Array Values Equal to K/3375. Minimum Operations to Make Array Values Equal to K.csproj" />
     <Project Path="Problems/3379. Transformed Array/3379. Transformed Array.csproj" />
