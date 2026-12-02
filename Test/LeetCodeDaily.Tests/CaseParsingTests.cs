@@ -188,4 +188,29 @@ public class CaseParsingTests
         Assert.Equal(2.5, doubleCase.Input);
         Assert.Equal(7.25, doubleCase.ExpectedResult);
     }
+
+    [Fact]
+    public void ParseCases_NullableInt_ParsesValueAndNull()
+    {
+        var valueCase = """
+        40
+        0
+        """.ParseCases<int?, int>();
+        Assert.Equal(40, valueCase.Input);
+
+        var nullCase = """
+        null
+        0
+        """.ParseCases<int?, int>();
+        Assert.Null(nullCase.Input);
+    }
+
+    [Fact]
+    public void ParseCases_NullLiteralForNonNullableInt_Throws()
+    {
+        Assert.Throws<FormatException>(() => """
+        null
+        0
+        """.ParseCases<int, int>());
+    }
 }
