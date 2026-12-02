@@ -18,6 +18,7 @@
     <Project Path="Problems/1310. XOR Queries of a Subarray/1310. XOR Queries of a Subarray.csproj" />
     <Project Path="Problems/1331. Rank Transform of an Array/1331. Rank Transform of an Array.csproj" />
     <Project Path="Problems/1351. Count Negative Numbers in a Sorted Matrix/1351. Count Negative Numbers in a Sorted Matrix.csproj" />
+    <Project Path="Problems/1352. Product of the Last K Numbers/1352. Product of the Last K Numbers.csproj" />
     <Project Path="Problems/1357. Apply Discount Every n Orders/1357. Apply Discount Every n Orders.csproj" />
     <Project Path="Problems/1358. Number of Substrings Containing All Three Characters/1358. Number of Substrings Containing All Three Characters.csproj" Id="74714775-87a0-4527-a28b-ab86f5dd660b" />
     <Project Path="Problems/136. Single Number/136. Single Number.csproj" />
