@@ -7,8 +7,10 @@ namespace LeetCodeDaily.Extensions;
 
 public static class CaseParsingExtensions
 {
-    public static void UnsafeRun(this string input, int approachIndex = 0)
+    public static string UnsafeRun(this string input, int approachIndex = 0)
     {
+        var inputCopy = input;
+
         var entryAssembly = Assembly.GetEntryAssembly();
 
         var solutionType =
@@ -67,6 +69,8 @@ public static class CaseParsingExtensions
 
         var baseCase = methodCall.Invoke(null, new object[] { input });
         (baseCase as dynamic)!.DetectAndRun(approachIndex);
+
+        return inputCopy;
     }
 
     public static Case<TInput, TResult> ParseCases<TInput, TResult>(this string rawInput)
