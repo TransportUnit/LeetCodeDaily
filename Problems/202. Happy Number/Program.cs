@@ -1,5 +1,6 @@
 ﻿using LeetCodeDaily.Core;
 
+/*
 if (!Console.IsInputRedirected)
 {
     Console.Write("Calculate convergences? (This will take a while) [y|n]: ");
@@ -17,6 +18,7 @@ if (!Console.IsInputRedirected)
 
     Console.WriteLine();
 }
+*/
 
 Case
     .CreateCase(
