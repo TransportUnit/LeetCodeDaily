@@ -162,7 +162,7 @@ public static class CaseParsingExtensions
         if (ParserRegistry.TryParse(line, targetType, out var custom))
             return custom;
 
-        if (line == "null" && !targetType.IsValueType)
+        if (line == "null" && (!targetType.IsValueType || Nullable.GetUnderlyingType(targetType) != null))
             return null!;
 
         if (targetType == typeof(TreeNode))
@@ -242,7 +242,8 @@ public static class CaseParsingExtensions
             return rawValues.ToArrayOfType(elemType);
         }
 
-        return Convert.ChangeType(line, targetType, CultureInfo.InvariantCulture);
+        var effectiveType = Nullable.GetUnderlyingType(targetType) ?? targetType;
+        return Convert.ChangeType(line, effectiveType, CultureInfo.InvariantCulture);
     }
 
     private static string StripSurroundingQuotes(string line)
