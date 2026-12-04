@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Problems/">
+    <Project Path="Problems/3884. First Matching Character From Both Ends/3884. First Matching Character From Both Ends.csproj" />
     <Project Path="Problems/1352. Product of the Last K Numbers/1352. Product of the Last K Numbers.csproj" />
     <Project Path="Problems/1357. Apply Discount Every n Orders/1357. Apply Discount Every n Orders.csproj" />
     <Project Path="Problems/3360. Stone Removal Game/3360. Stone Removal Game.csproj" />
@@ -14,7 +15,6 @@
     <Project Path="Problems/3069. Distribute Elements Into Two Arrays I/3069. Distribute Elements Into Two Arrays I.csproj" />
     <Project Path="Problems/1386. Cinema Seat Allocation/1386. Cinema Seat Allocation.csproj" />
     <Project Path="Problems/3702. Longest Subsequence With Non-Zero Bitwise XOR/3702. Longest Subsequence With Non-Zero Bitwise XOR.csproj" />
-    <Project Path="Problems/3090. Maximum Length Substring With Two Occurrences/3090. Maximum Length Substring With Two Occurrences.csproj" />
   </Folder>
   <Folder Name="/Test/">
     <Project Path="Test/LeetCodeDaily.Runner/LeetCodeDaily.Runner.csproj" />
